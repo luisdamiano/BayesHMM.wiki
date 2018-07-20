@@ -25,8 +25,8 @@ Goal: prepare version to be submitted to CRAN.
 ### Fit
 
 - [ ] Pretty output for print, summary, show, and other related descriptive functions.
-- [ ] Simplify simulated sample extraction.
-- [ ] Validate user-given covariates against model specification (ex. dimension of observation series).
+- [x] Simplify simulated sample extraction.
+- [x] Validate user-given covariates against model specification (ex. dimension of observation series).
 
 ### Diagnose
 
@@ -63,6 +63,7 @@ Goal: expand model support and tools for data analysis.
 
 - General
     - [ ] Add densities: [TO BE COMPLETED].
+    - [ ] Use column names of user-input observation for pretty print and plots.
 - Observation model
     - [ ] Add ARMA and GARCH observation model.
 - Transition model
@@ -70,11 +71,12 @@ Goal: expand model support and tools for data analysis.
     - [ ] Add multinomial regression with baseline reference category for transition model.
 
 ### Validate
+
 - [ ] Provide predictive checks specific for mixture and time-varying models.
 
 ### Fit
 
-None.
+- [ ] Allow user to minimize output by Stan compiler and optimizer. Keep output, show only if error.
 
 ### Diagnose
 - [ ] Add support for pseudo-residuals.
@@ -83,6 +85,7 @@ None.
 - [ ] Allow drawing a multivariate series in one plot.
 - [ ] Add visualizations for covariates.
 - [ ] Add visualizations specific for mixture and time-varying models.
+- [ ] Add scatterplot for multivariate (possibly clustered) observations.
 
 ### Select
 
